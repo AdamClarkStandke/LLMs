@@ -14,5 +14,5 @@ Currently this repo implements the following chapters of the book:
 This repo also contains my implementation of the book [Build a Reasoning Model (From Scratch) by Sebastian Raschka](https://www.manning.com/books/build-a-reasoning-model-from-scratch). The book details how modern reasoning-oriented LLMs work by building their core methods such as inference-time methods and training-based approaches such as reinforcement learning and knowledge distillation.  
 Currently this repo implements the following chapters of the book:
 * [Chapter 4 and 5](https://github.com/AdamClarkStandke/LLMs/blob/main/InferenceTimeScaling_BookCh4%265.ipynb)
-* [Chapter 6 and 7]()
+* [Chapter 6 and 7](https://github.com/AdamClarkStandke/LLMs/blob/main/Ch6%267_Training_GRPO_RLVR.ipynb)
 * [Chapter 8](https://github.com/AdamClarkStandke/LLMs/blob/main/chapter8.ipynb)
