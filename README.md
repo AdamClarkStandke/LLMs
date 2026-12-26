@@ -16,3 +16,9 @@ Currently this repo implements the following chapters of the book:
 * [Chapter 4 and 5](https://github.com/AdamClarkStandke/LLMs/blob/main/InferenceTimeScaling_BookCh4%265.ipynb)
 * [Chapter 6 and 7](https://github.com/AdamClarkStandke/LLMs/blob/main/Ch6%267_Training_GRPO_RLVR.ipynb)
 * [Chapter 8](https://github.com/AdamClarkStandke/LLMs/blob/main/chapter8.ipynb)
+
+## An Illustrated Guide to AI Agents (From Scratch)
+This repo also contains my implementation of the book [An Illustrated Guide to AI Agents by Maarten Grootendorst and Jay Alammar ](https://ai-agents-book.com/).This book details how to build an AI agent and multi-Agent system from scratch by assembling the main components that comprise an AI agent i.e., LLMs, Memory, Tools, and Planning. Currently this repo implements the following chapters of the book:
+* [Chapter 2: Basic Agent](https://github.com/AdamClarkStandke/LLMs/blob/main/Chapter2_Agents.ipynb)
+* [Chapter 4: Agent with Memory](https://github.com/AdamClarkStandke/LLMs/blob/main/Ch5_Memory.ipynb)
+
