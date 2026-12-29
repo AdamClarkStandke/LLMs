@@ -1,4 +1,4 @@
-# Scratch LLMs 
+# Scratch LLMs and AI Agents
 This repo will detail different LLM models and methods that are in use today. Instead of using popular libraries to implement these models and methods I want this repo to contain code from papers and/or books that detail the implementation process from scratch. I will update this repo as I find more papers and/or books that implement many of today's LLM models, Agents, Run-time Environments, Harnesses etc., from scratch.
 
 ## Build a Large Language Model (From Scratch)
