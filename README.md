@@ -20,5 +20,5 @@ Currently this repo implements the following chapters of the book:
 ## An Illustrated Guide to AI Agents (From Scratch)
 This repo also contains my implementation of the book [An Illustrated Guide to AI Agents by Maarten Grootendorst and Jay Alammar ](https://ai-agents-book.com/).This book details how to build an AI agent and multi-Agent system from scratch by assembling the main components that comprise an AI agent i.e., LLMs, Memory, Tools, and Planning. Currently this repo implements the following chapters of the book:
 * [Chapter 2: Basic Agent](https://github.com/AdamClarkStandke/LLMs/blob/main/Chapter2_Agents.ipynb)
-* [Chapter 4: Agent with Memory](https://github.com/AdamClarkStandke/LLMs/blob/main/Ch5_Memory.ipynb)
-
+* [Chapter 4: Equipping Agent with Memory](https://github.com/AdamClarkStandke/LLMs/blob/main/Ch5_Memory.ipynb)
+* [Chapter 5: Equipping Agent with tools](https://github.com/AdamClarkStandke/LLMs/blob/main/Ch5_Tools.ipynb)
