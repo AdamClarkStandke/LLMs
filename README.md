@@ -22,3 +22,4 @@ This repo also contains my implementation of the book [An Illustrated Guide to A
 * [Chapter 2: Basic Agent](https://github.com/AdamClarkStandke/LLMs/blob/main/Chapter2_Agents.ipynb)
 * [Chapter 4: Equipping Agent with Memory](https://github.com/AdamClarkStandke/LLMs/blob/main/Ch5_Memory.ipynb)
 * [Chapter 5: Equipping Agent with tools](https://github.com/AdamClarkStandke/LLMs/blob/main/Ch5_Tools.ipynb)
+* [Chapter 6: Equipping Agent with Planning](https://github.com/AdamClarkStandke/LLMs/blob/main/Chapter6_Planning.ipynb)
